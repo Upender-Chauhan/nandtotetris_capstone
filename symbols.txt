@@ -1,0 +1,11 @@
+SYMBOL               TYPE       ADDRESS
+------------------------------------------
+LOOP                 label      0
+PRESSED              label      8
+PAINT                label      10
+ROWLOOP              label      18
+COLLOOP              label      22
+color                variable   16
+addr                 variable   17
+rows                 variable   18
+cols                 variable   19
